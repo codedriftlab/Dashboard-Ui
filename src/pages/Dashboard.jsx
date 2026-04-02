@@ -1,10 +1,17 @@
-import Table from "../components/Table";
+import SummaryCards from "../components/SummaryCards";
+import TransactionTable from "../components/TransactionTable";
+import Charts from "../components/Charts";
+import RoleSwitcher from "../components/RoleSwitcher";
+import Insights from "../components/Insights";
 
 export default function Dashboard() {
   return (
     <div>
-      <h2 className="text-2xl mb-4">Dashboard</h2>
-      <Table />
+      <RoleSwitcher />
+      <SummaryCards />
+      <Charts />
+      <TransactionTable />
+      <Insights />
     </div>
   );
 }
